@@ -21,8 +21,9 @@ Preliminary work:
   - If bad: ask e.g. "Proceed despite bad setup?"
 
 Work:
-- Thoroughly walk through all user-facing flows, one flow at a time
-  - Don't skip anything. Every flow and detail matters.
+- Group the in-scope user-facing flows by area of the app. Assign one fresh agent to each area and run the audits in parallel.
+  - Each agent walks every flow in its area in a real browser, one flow at a time. Combine their findings by flow.
+- If another audit pass is needed, start fresh agents. An agent that remembers its earlier fixes tends to revisit the same paths.
 - Multiple metrics, for example:
   - Inconsistencies? Does everything make sense (from user POV)?
   - Easy for the user to use?
