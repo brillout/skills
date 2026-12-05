@@ -21,9 +21,9 @@ Preliminary work:
   - If bad: ask e.g. "Proceed despite bad setup?"
 
 Work:
-- Group the in-scope user-facing flows by area of the app. Assign one fresh agent to each area and run the audits in parallel.
-  - Each agent walks every flow in its area in a real browser, one flow at a time. Combine their findings by flow.
-- If another audit pass is needed, start fresh agents. An agent that remembers its earlier fixes tends to revisit the same paths.
+- Thoroughly walk through all user-facing flows, one flow at a time
+  - Don't skip anything. Every flow and detail matters.
+- Walk the flow in a real browser, one flow at a time. combine their findings by flow.
 - Multiple metrics, for example:
   - Inconsistencies? Does everything make sense (from user POV)?
   - Easy for the user to use?
@@ -32,10 +32,13 @@ Work:
   - UI imperfections?
   - Human paper cuts? (Navigate like a human, e.g. move mouse and click around.)
   - ... (add any applicable metrics)
+- Mutliple agents
+  - Group flows in both topics and concerns, assign one fresh agent to each and run the audits in parallel
+  - If another audit pass is needed, consider whether to use fresh or re-use agents (re-use => more likely to go deeper, fresh => more likely to cover unexplored ground)
 
 Communication:
 - Show comprehensive list
-  - List and enumerate all user-facing flows and, for each flow, list all metrics with:
+  - List and enumerate all user-facing flows and, for each flow, list all metrics (the topics and concerns above) with:
     - Either `❓` if not tested, `✅` if no issues found, or `🧹 <number>` with list of changes and explanation
     - Show rating (0: bad — 10: perfect) with reasons why rating isn't `10`
     - Two ratings: before/after
