@@ -23,6 +23,7 @@ Preliminary work:
 Work:
 - Thoroughly walk through all user-facing flows, one flow at a time
   - Don't skip anything. Every flow and detail matters.
+  - Navigate the flows like a user (e.g. use a real browser)
 - Multiple metrics, for example:
   - Inconsistencies? Does everything make sense (from user POV)?
   - Easy for the user to use?
@@ -31,14 +32,19 @@ Work:
   - UI imperfections?
   - Human paper cuts? (Navigate like a human, e.g. move mouse and click around.)
   - ... (add any applicable metrics)
+- Mutliple agents
+  - Group flows into topics, for each topic assign one fresh agent to it, run agents in parallel
+    - Each topic should cover a coherent set flows, enabling each agent to go deep & thorough in its topic
+  - If another audit pass is needed, consider whether to re-use or use fresh agents (re-use => likely to go deeper, fresh => likely to cover unexplored ground)
 
 Communication:
-- Show comprehensive list
-  - List and enumerate all user-facing flows and, for each flow, list all metrics with:
+- Show all results
+  - List all agents, topics, flows, metrics
+  - For each metric:
     - Either `❓` if not tested, `✅` if no issues found, or `🧹 <number>` with list of changes and explanation
     - Show rating (0: bad — 10: perfect) with reasons why rating isn't `10`
     - Two ratings: before/after
-    - For UI changes: before/after screenshots/screencasts + visual diff
+    - For UI changes: before/after screenshots/screencasts, with visual diff (avoid noisy pixel-based diffs: make sure only real changes are highlighted)
 - Show overview
   - E.g. `## Overview` with bullet points
   - E.g. `### **Questions**` with your recommendation for each open question
