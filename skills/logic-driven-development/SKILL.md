@@ -26,13 +26,6 @@ Content:
 - Skip source code that don't represent business logic, e.g. `examples/`
   - Except tests: create a `LOGIC.md` only describing what the tests cover (don't explain how the test file work)
 
-Clear writing:
-- Zero ambiguity: the reader must never second-guess what a sentence means
-- Minimal prior reading: each sentence understandable on its own
-- Established concepts => use their established name, whatever the domain
-- No new jargon. Coin a term only when the concept has no established name, and explain every coinage in `## Glossary`.
-- One concept => one name, used verbatim across all `LOGIC.md` files. Never rotate synonyms: the reader assumes different words mean different things.
-
 
 ## File content
 
