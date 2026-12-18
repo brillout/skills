@@ -73,10 +73,10 @@ It enables you to:
 
 ### Get started
 
-Install the `logic-driven-development` skill:
+Install the `logic-driven-development` skill, together with the `clear-writing` skill it uses:
 
 ```shell
-npx skills add brillout/skills --skill logic-driven-development
+npx skills add brillout/skills --skill logic-driven-development clear-writing
 ```
 
 Then tell AI:
