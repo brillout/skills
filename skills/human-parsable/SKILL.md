@@ -10,17 +10,17 @@ description: >-
 
 # Goal
 
-Make large amounts of information human-parsable: the human gets the gist in seconds and finds any detail without reading everything.
+Structure large text so that humans can quickly navigate the text, e.g. quickly gets the gist at a glance and can quickly find details without having to read everything.
 
-That's the only rule. Everything below is a toolbox of examples — use what helps, skip what doesn't, be creative (don't limit yourself to the examples below).
+That's the only rule. Everything below are just ideas — use what helps, skip what doesn't, be creative (don't limit yourself to the ideas below).
 
 Small amount of information => just answer, structure is overhead.
 
-# Examples
+# Ideas
 
-- TL;DR — as bullet points, everything important at a glance
+- TL;DR — as bullet points, acting like a Table of Contents.
 - Sections — one `## Subsection` per TL;DR bullet, same name and same order (skip it if the bullet says it all)
-- Bury details, e.g. in collapsibles, GitHub gist, file, ...
+- Bury details, e.g. in a collapsible, GitHub gist, file, ...
 - Decisions
   - List and enumerate decisions => the human sees all decisions at a glance
   - Highlight the choices and your recommendation
