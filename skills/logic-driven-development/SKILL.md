@@ -26,10 +26,6 @@ Content:
 - Skip source code that don't represent business logic, e.g. `examples/`
   - Except tests: create a `LOGIC.md` only describing what the tests cover (don't explain how the test file work)
 
-Clear writing: you must always read the `clear-writing` skill and follow it, where:
-- The glossary is the `## Glossary` section
-- The related texts are all `LOGIC.md` files: one concept => one name across all of them
-
 
 ## File content
 
