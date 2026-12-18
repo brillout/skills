@@ -1,7 +1,7 @@
 ---
 name: clear-writing
 description: >-
-  Writing text that a human must understand exactly, for example documentation or a specification.
+  Whenever writing human text (e.g. English).
   Before writing such text, you must always read this skill.
 ---
 
