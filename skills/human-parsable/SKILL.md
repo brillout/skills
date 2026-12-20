@@ -10,16 +10,17 @@ description: >-
 
 # Goal
 
-Structure large text so that humans can quickly navigate the text, e.g. quickly gets the gist at a glance and can quickly find details without having to read everything.
+Structure non-small text so that humans can quickly navigate the text, e.g. quickly gets the gist at a glance and can quickly find details without having to read everything.
 
 That's the only rule. Everything below are just ideas — use what helps, skip what doesn't, be creative (don't limit yourself to the ideas below).
 
-Small amount of information => just answer, structure is overhead.
+Small amount of information => consider just answering, structure might be overhead.
 
 # Ideas
 
 - TL;DR — as bullet points, acting like a Table of Contents.
 - Sections — one `## Subsection` per TL;DR bullet, same name and same order (skip it if the bullet says it all)
+- Every piece of text has a heading
 - Bury details, e.g. in a collapsible, GitHub gist, file, ...
 - Decisions
   - List and enumerate decisions => the human sees all decisions at a glance
