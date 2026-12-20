@@ -1,10 +1,10 @@
 ---
 name: human-parsable
 description: >-
-  Efficiently communicating large amounts of information to humans.
+  Efficiently communicate substantial amounts of information (more than 2-3 sentences) to humans.
 
-  For example: a final summary of your work, a report, a plan, a review, a PR description.
-  Before writing such a message, you must always read this skill.
+  For example: a non-small comment, a report, a plan, a review.
+  Before writing any substantial amount of human text (e.g. English), you must always read this skill.
   For a task that will end with such a message, read it when you start the task.
 ---
 
