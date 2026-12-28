@@ -26,7 +26,7 @@ Small amount of information => consider just answering, structure might be overh
   - List and enumerate decisions => the human sees all decisions at a glance
   - Highlight the choices and your recommendation
   - Make choosing easy, e.g. numbers for decisions and letters for choices => the human can reply `1B`
-    - And convenient, e.g. "Reply `Ok` to agree with my recommendations, and list any decisions you want instead e.g. `Ok, 1B` (the rest is agreed)"
+    - And convenient, e.g. "Reply `ok` to agree with my recommendations, and list any decisions you want instead e.g. `ok 1B` (the rest is agreed)"
 - Highlight
   - What the human must know
   - Results, not the journey — order by importance to the human, not by the order you did things
